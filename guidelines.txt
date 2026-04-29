@@ -1,0 +1,1432 @@
+WordPress.org Plugin Directory and Plugin Development Guidelines
+Official
+ 
+Guidelines
+ Link:
+https://developer.wordpress.org/plugins/wordpress-org/detailed-plugin-guidelines/
+Have you read the guidelines and this 
+plugin
+ complies with them?
+Upon submitting your 
+plugin
+, you agreed and confirmed that it complies with the 
+WordPress
+.org 
+Plugin Directory
+ Guidelines
+, which apply to all plugins in the 
+directory
+.
+Our automated tools have detected patterns that may require a closer look regarding compliance with certain guidelines. We will verify this during our manual review, but it’s best to address any potential issues beforehand. In particular, please pay attention to the following:
+Any included code 
+must be GPL-compatible
+. This means, among others, that the users have to receive the four essential freedoms: (0) to run the program, (1) to study and change the program in source code form, (2) to redistribute exact copies, and (3) to distribute modified versions. 
+(Guidelines 1 & 4)
+Plugins 
+must not restrict or lock functionality
+. 
+(Guidelines 1, 5, & 9 — see clarification on 
+SaaS
+ in Guideline 6)
+Please check it, and if you think everything is fine, do not worry. Our tools are very thorough and may highlight different things as potential issues.
+Is the name of this 
+plugin
+ descriptive and distinctive, and does it 
+respect
+ the trademarks and project names of others?
+Choosing a name for a 
+plugin
+ can be challenging - it needs to be distinctive and meaningful, but also carefully chosen to avoid overlapping with existing plugins or inadvertently use someone else's trademark or project name in a way that could lead to confusion.
+ General 
+plugin
+ name/slug requirements
+Plugin
+ names and slugs 
+must not be too generic
+; they should 
+briefly describe what the 
+plugin
+ does
+.
+Plugin
+ names and slugs 
+can be original and unique
+, even if they don’t describe the functionality directly — as long as they are recognizable and distinctive.
+Plugin
+ names and slugs 
+must be distinguishable
+ from those of other plugins to avoid confusion.
+Plugin
+ names and slugs 
+must respect others' trademarks and project names
+. If your 
+plugin
+ includes a trademark or project name that you do not own, you must clearly mention it in a way that denotes that there is no affiliation.
+Steps to resolve this issue
+Choose a display name and slug that is distinctive, describes your 
+plugin
+ or uses a unique name, while respecting others’ trademarks and project names, (
+check for further details below
+) then:
+Update the display name
+ in 
+both the readme file and 
+plugin
+ headers
+.
+Update the slug
+ in 
+your 
+plugin
+ files
+, for example in the internationalization functions.
+Reply to this email 
+requesting a new slug reservation
+.
+In addition to the changes you have made to your code, we also need to reserve and allocate the new slug that you have chosen for your submission.
+Upload a new version via the "
+Add your 
+plugin
+" page.
+If you are confident that the new name is suitable, there is no need to wait for confirmation of the new slug reservation. You may see a warning regarding the 'Text Domain', as we haven't changed the slug on our side yet. That's fine.
+Also, please, don't check just 
+this names
+, 
+there are other places or resources where you may not use any trademarked (or commonly 
+recognized) terms
+ in a manner that that is likely to cause confusion. This includes (but is not limited to):
+Your username 
+farazfrank
+ and your display name.
+The 
+plugin
+ contributor's username and display name.
+farazfrank
+ - FARAZFRANK
+The URLs of this 
+plugin
+.
+Graphic resources such as this 
+plugin
+ icons and banners.
+Are you the owner?
+ If there are any issues with the trademark or project name and this is indeed an official 
+plugin
+, it is likely that we have not been able to identify the current owner of the 
+plugin
+ as the trademark / project owner.
+Keep in 
+mind,
+ if you were hired as a freelance developer or a consultant specifically to create this 
+plugin
+, then 
+they must own the 
+plugin
+. Being granted permission is not enough. This is for their legal protection as well as yours. They can add you as a 
+committer
+ to the 
+plugin
+ so you can manage it from your account, but 
+the owner must be them
+, not a temp-employee.
+In order to solve this, you can do one of the following:
+Prove that you legally have the right to the original name/slug.
+Change your user email to an official one or provide us with the user account for an official owner to whom we should transfer the 
+plugin
+ (they can create a new account if they need to)
+Note
+: Should you have this 
+plugin
+ approved with the correct name and then go back to infringement of trademarks, we will close your 
+plugin
+. Please don’t do this, even if you see other people ‘getting away with it.’ We have a lot of plugins and we’re contacting everyone in small batches to be manageable. They won’t get away with it forever, and they risk being banned from the 
+directory
+. Which no one 
+wants.
+ 
+Tips on choosing a suitable name (
+and avoiding back-and-forth in this process
+).
+Choosing a name for a 
+plugin
+ can be challenging - it needs to be distinctive and meaningful, but also carefully chosen to avoid overlapping with existing plugins or inadvertently use someone else's trademark or project name in a way that could lead to confusion.
+️ Avoid Name Similarity
+In this context, by 
+"similar"
+ we mean something that 
+goes beyond a letter-by-letter or word-by-word comparison
+. We also look into similar naming patterns, lookalike names or meanings.
+You must ensure that the name of your 
+plugin
+ is distinctive and does not cause confusion with others.
+How can you check this? Easy!
+Perform a 
+search engine query
+ for the 
+plugin
+ name (
+Google
+, 
+DuckDuckGo
+, 
+Bing
+, 
+ChatGPT
+) and parts of it.
+If you find other plugins with 
+"similar"
+ names, change your 
+plugin
+'s name to something more distinctive and that won't cause confusion.
+Go back to step 1 and check again, just in case.
+ Changing the 
+plugin
+ name by adding 
+a
+ additional letter or a 
+generic word
+ (Advanced, Simple, 
+etc
+) will probably not solve this problem at all.
+ Your 
+plugin
+ name has to 
+clearly stand out from other's plugins
+. You could try adding a coined term, your personal brand or a unique identifier at the beginning of the name. We rely on your creativity!
+ Avoid Trademark / Project Names Confusion
+Identify trademarks and project names mentioned in your 
+plugin
+ name "Dead Link 
+Checker"and
+ the slug "dead-link-checker
+" .
+ The AI has detected 
+ "Dead Link Checker" as potential trademark(s).
+To avoid potential misuse:
+If a trademark or project name is used at the 
+beginning
+ of your 
+plugin
+ name/slug and you are 
+not the owner
+, it could imply false affiliation.
+If the trademark appears elsewhere in the name/slug but 
+is not part of a clear structure
+ indicating 
+unaffiliation
+, it may still be problematic.
+Do not use any altered forms of a trademark, such as 
+blend words or portmanteaus
+.
+A safer naming pattern is to place the trademark at the end, following a phrase like "for" or "with".
+ Examples
+Assuming you 
+are
+ creating a 
+plugin
+ that integrates with 
+WooCommerce
+ and you are not 
+WooCommerce
+:
+ "
+WooCommerce
+ Prices Updater" Trademarks issue as it implies affiliation with 
+WooCommerce
+.
+ "Prices Updater 
+WooCommerce
+" Trademarks issue as it lacks a clear structure indicating no affiliation.
+ "Prices for 
+WooCommerce
+" It is too generic.
+ "Prices for 
+WooCommerce
+ by 
+farazfrank
+". This 
+plugin
+'s distinguishing term shouldn't go at the end. It should be at the beginning.
+ "AB Prices for 
+WooCommerce
+". The term that distinguishes this 
+plugin
+ should be clearly differentiating, adding a few letters is not enough.
+ "
+PricesPress
+ for 
+WooCommerce
+" This is considered portmanteau using the 
+WordPress
+ trademark.
+ "Prices Updater for 
+WooCommerce
+" Regarding trademarks it avoids indicating affiliation. However, there is a similarity issue, as there are other plugins with similar names.
+ "Easy Prices Updater for 
+WooCommerce
+" Similarity issue: Adding a generic word to avoid similarity won't make it sufficiently distinguishable.
+ "
+Priconix
+ Sync for 
+WooCommerce
+" Ok! Original, distinguishable, unique name that is also not in use by others.
+ "
+farazfrank
+ Prices Updater for 
+WooCommerce
+" Ok! as it includes a unique identifier and clarifies 
+unaffiliation
+ (
+Ask 
+ChatGPT
+)
+Problem 
+With
+ Plugin Name:
+#. DISPLAY NAME
+#. 
+ The plugin display name includes a long list of keywords/phrases after the main name (Snow Falling, Christmas, Halloween, Valentine, Autumn Leaves, 
+Rain
+ Animation). This appears as keyword stuffing and makes the name overly long and not concise. The base name “Weather Effect” is also fairly generic and would benefit from a distinctive prefix (author/company or crafted term) to avoid confusion with similar plugins.
+#.   
+↳
+ Suggested name: 
+AWPLife
+ Weather Effects
+The reason for this is we have some requirements about plugin names, like you can't include the word "plugin" or "
+wordpress
+" in them (it's redundant after all), but also because names that are too long, or too short, or too generic are really annoying.
+When a name is over 4 words, it's frustrating for users and developers alike and makes for an extremely poor experience. This is especially true of a plugin with stop words like "a" or "an" or "the" or even "by".
+Plugin names like "cars" and "users" aren't permitted because their names are too generic. Try to use a better name like "
+car organize
+" or "user management" -- something that's more specific to the exact nature of your plugin. Generic plugin names are usually used to try and scam SEO.
+Using terms like "Best", "#1", "First", "Perfect", "The Most" and similar to describe this plugin in comparison to other plugins is not allowed. General claims like this are not allowed in plugins. You can use adjectives that do not compare this plugin to all other options such as "Good", "Excellent", "Magnificent", "Great", "Fantastic".
+Problem 
+With
+ Plugin
+ 
+Description:
+#. DESCRIPTION
+#. 
+ The readme uses superlative promotional language (e.g. 'The Best Weather Animation & Seasonal Effects Plugin') which is a general claim and is not allowed. The long marketing-style title and repeated keywords in the readme also resemble keyword-stuffing.
+Please ensure that your 
+plugin
+ adheres to best practices, including the following:
+ Use 
+wp_enqueue
+ commands
+## Use 
+wp_enqueue
+ commands
+Your
+ plugin is not correctly including JS and/or CSS. You should be using the built in functions for this
+:
+When including 
+JavaScript code
+ you can use:
+wp_register_
+script
+(
+) and 
+wp_enqueue_script
+()
+ to add JavaScript code from a file.
+wp_add_inline_
+script
+(
+)
+ to add inline JavaScript code to previous declared scripts.
+When including 
+CSS
+ you can use:
+wp_register_
+style
+(
+) and 
+wp_enqueue_style
+()
+ to add CSS from a file.
+wp_add_inline_
+style
+(
+)
+ to add inline CSS to previously declared CSS.
+Note that as of 
+WordPress
+ 6.3, you can easily pass attributes like defer or async: 
+https://make.wordpress.org/core/2023/07/14/registering-scripts-with-async-and-defer-attributes-in-wordpress-6-3/
+Also, as of 
+WordPress
+ 5.7, you can pass other attributes by using this functions and filters: 
+https://make.wordpress.org/core/2021/02/23/introducing-script-attributes-related-functions-in-wordpress-5-7/
+If you're trying to 
+enqueue
+ on the admin pages you'll want to use the admin 
+enqueues
+.
+https://developer.wordpress.org/reference/hooks/admin_enqueue_scripts/
+https://developer.wordpress.org/reference/hooks/admin_print_scripts/
+https://developer.wordpress.org/reference/hooks/admin_print_styles/
+ Why it matters
+: Because of performance and compatibility, please make use of the built in functions for including static and dynamic JS and/or CSS.
+ Identify JS and CSS outputs
+: Look for any 
+<script>
+ or 
+<style>
+ HTML tags in your 
+plugin
+. In the majority of cases you could 
+enqueue
+ them.
+ Fix it
+: Make use of the specific function for 
+enqueue
+ them:
+Type of code
+Functions
+Static JS
+wp_register_script()
+ , 
+wp_enqueue_script()
+ , 
+admin_enqueue_scripts()
+Inline JS
+wp_add_inline_script
+()
+Static CSS
+wp_register_style
+()
+ , 
+wp_enqueue_style
+()
+Inline CSS
+wp_add_inline_style
+()
+ In the public pages you can 
+enqueue
+ them using the hook 
+wp_enqueue_
+scripts
+(
+)
+ .
+ In the admin pages you can 
+enqueue
+ them using the hook 
+admin_enqueue_
+scripts
+(
+)
+ . You can also use 
+admin_print_
+scripts
+(
+)
+ and 
+admin_print_styles
+()
+ .
+ As of 
+WordPress
+ 6.3, you can 
+easily pass attributes like defer or 
+async
+, as of 
+WordPress
+ 5.7, you can 
+pass other attributes by using 
+functions and filters
+.
+Example:
+function
+ 
+schemage_enqueue_script
+() {
+    
+wp_enqueue_
+script
+(
+ '
+schemage_js
+', 
+plugins_url
+( '
+inc
+/main.js', __FILE__ ), array(), SCHEMAGE_VERSION, true );
+}
+add_
+action
+(
+ '
+wp_enqueue_scripts
+', '
+schemage_enqueue_script
+' );
+Your JS/CSS is now 
+enqueued
+!
+ 
+Nonces
+ and User Permissions 
+Before
+ Processing Requests
+ Why it matters
+: 
+Nonces
+ and permissions checks ensure that the request comes from a trusted source, protecting against security threats like CSRF (Cross-Site Request Forgery) attacks.
+Please 
+check the official 
+WordPress
+ docs on 
+nonces
+ and 
+this article
+ for details — this is a quick summary.
+ Spot it
+: Look for functions that interact with 
+$_
+GET
+ ,
+ 
+$_POST
+ , 
+$_REQUEST
+ and perform actions triggered by the user/browser that modify data or perform sensitive actions (e.g., privileged actions or data manipulation). For such actions, you should always check for a nonce.
+Additionally, verify user permissions if the action is restricted to certain roles (e.g., admin, editor).
+When in doubt, play it safe: always check.
+ Fix it
+Create a nonce 
+( 
+wp
+_nonce_field
+()
+ , 
+wp_nonce_url
+()
+ , 
+wp_create_nonce
+()
+ ). If you need to pass the nonce to JavaScript you can make use of 
+wp_localize_script
+()
+Pass it with the request.
+Check the nonce ( 
+check_admin_referer()
+ , 
+check_ajax_referer()
+ , 
+wp_verify_nonce()
+ ) , and permissions if applicable ( 
+current_user_can
+()
+ ) .
+Example (nonce check):
+function
+ 
+deadlich_save_email
+(){
+    if ( !
+isset
+( $_POST['
+deadlich_nonce
+'] ) || !
+wp_verify_nonce
+( 
+sanitize_text_field
+( 
+wp_unslash
+( $_POST['
+deadlich_nonce
+'] ) ), '
+deadlich_save_email_action
+' ) ) {
+        
+wp_send_json_
+error
+(
+ 'Invalid nonce.' );
+    }
+    
+if
+ ( !
+current_user_can
+( '
+edit_posts
+' ) ) {
+        
+wp_send_json_
+error
+(
+ 'Insufficient permissions.' );
+    }
+    if ( 
+isset
+( $_POST['
+post_id
+'] ) && 
+isset
+( $_POST['price'] ) ) {
+        
+update_post_meta
+( 
+absint
+( $_POST['
+post_id
+'] ), 'price', 
+floatval
+( $_POST['price'] ) );
+    }
+}
+add_
+action
+(
+ '
+wp_ajax_deadlich_save_email
+', '
+deadlich_save_email
+' );
+ Without nonce and permissions checks, anyone could call this AJAX endpoint and change the price data for any post - risky!
+ Use Prefixes for declarations, 
+globals
+ and stored data
+ Why it matters
+: Prefixing avoid naming collisions with other themes, plugins, or 
+WordPress
+ core functions.
+A prefix is a string placed in front of a name to avoid collisions. 
+It must be at least 4 characters long, feel distinct and unique to the plugin (do not use common words)
+, and be separated by an underscore or dash.
+Please 
+check the official 
+WordPress
+ docs on avoiding name collisions
+.
+ Identify not prefixed names
+: Look for any name that is used in a place where it can create a collision.
+Type of element
+Affected elements
+Declarations
+Functions, classes, 
+etc
+ (if not under a namespace)
+Globals
+Global variables, namespaces, 
+define(
+)
+ .
+Data storage
+update_option
+()
+ , 
+set_transient
+()
+ , 
+update_post_meta
+()
+ , etc.
+WordPress
+ declarations
+add_shortcode()
+ , 
+register_post_type()
+ , 
+add_menu_page()
+ , 
+wp_register_script()
+ , 
+wp_localize_script()
+ , 
+add_action( '
+wp_ajax
+_...' )
+ , etc.
+If the defined name for that is not prefixed, that’s a potential issue! 
+ Fix it
+: Always prefix those names, for example if your plugin is called "Dead Link Checker" then you could use names like these:
+function 
+deadlich_save_post
+(){ ... }
+class 
+DEADLICH_Admin
+ { ... }
+update_option
+( '
+deadlich_options
+', $options );
+register_setting
+( '
+deadlich_settings
+', '
+deadlich_user_id
+', ... );
+define( 'DEADLICH_PLUGIN_DIR', 
+plugin_dir_path
+( __FILE__ ) );
+global $
+deadlich_options
+;
+add_action
+('
+wp_ajax_deadlich_save_data
+', ... );
+namespace 
+farazfrank
+\
+deadlinkchecker
+;
+## 
+Trialware
+ and Locked Features
+Please review your plugin to ensure that it 
+does not include any locked or restricted built-in functionality
+. This is not permitted under the 
+WordPress.org Plugin Directory Guidelines
+ you agreed to when submitting the plugin.
+ Guideline 5 – 
+Trialware
+Plugins must be 
+fully functional
+. You may 
+not
+:
+Lock, disable or limit built-in features behind a license key, trial period, usage limit, time, quota or any other kind of intended restriction.
+Even if the locked feature is present in the code "just in case the user upgrades," it’s still 
+not allowed
+. Your plugin may point out which features are available through a separated plugin, but that's it. All plugin code hosted on WordPress.org must be 
+free and fully functional
+.
+ Guideline 6 – 
+Serviceware
+Plugins may connect to a 
+legitimate external service to perform certain functionality
+, provided:
+The service performs actual processing on 
+external servers
+.
+The functionality provided 
+cannot be done
+ locally by the plugin.
+The service is clearly documented in your readme, including 
+Terms of Use
+ and 
+Privacy Policy
+ links.
+For example: a "Spam checker" plugin that connects to 
+a
+ external service to check for spam (and thus uses it to provide that functionality) is generally acceptable. A plugin that simply checks a license key to unlock local features is not.
+ Ask yourself:
+Does any 
+function
+ 
+only work after a license or payment
+?
+Is any functionality in the plugin code 
+disabled or limited
+ until it’s unlocked?
+Are there any limitations on the plugin 
+after a certain amount of time or usage
+?
+After excluding functionalities provided by legitimate external services, if the answer is 
+yes
+ to any of the above, the plugin 
+does not comply
+.
+ How to fix it:
+Remove all license checks
+ or other mechanisms that control access to features built in in the plugin code.
+Remove or fully enable
+ any built in features that are currently locked or limited.
+Make sure external services are compliant and clearly documented.
+ Important clarification:
+WordPress.org is 
+not a marketplace
+. It's a repository for 
+free, fully functional, GPL-compliant plugins
+.
+If you are not offering a service and want to offer additional features through a paid version, that code must be:
+Hosted elsewhere
+ (e.g., your own website).
+Not included
+ in the plugin hosted on WordPress.org.
+GPL compliant: 
+Do 
+not
+ include any mechanisms that would prevent a plug-in from being used after a license has been checked.
+Let us know once you’ve reviewed this and made the required changes.
+- There are clear “artificial limitations” where the plugin already contains backend handling/expected option keys (especially social media saving, and placeholders for video/slides/custom CSS), but the free UI deliberately disables those controls and/or does not send/save the data   . This fits the pattern of intentionally restricting functionality that 
+the codebase
+ is at least partially prepared to support.
+- 
+The plugin appears to intentionally gate “15+ social media icons” as a Pro feature even though the free code already supports saving many additional social media URLs server-side, while the free UI/JS only exposes/sends 3 fields (Facebook/Twitter/
+Instagram
+).
+## Out of Date
+ Libraries
+At least one of the 3rd party libraries you're using is out of date. Please upgrade to the latest stable version for better support and security. We do not recommend you use beta releases.
+## Calling core loading files directly
+Calling core files like 
+wp-config.php
+, 
+wp
+-blog-
+header.php
+, 
+wp-load.php
+ directly via 
+an include
+ is not permitted.
+These calls are prone to failure as not all 
+WordPress
+ installs have the exact same file structure. In addition it opens your plugin to security issues, as 
+WordPress
+ can be easily tricked into running code in an unauthenticated manner.
+Your code should always exist in functions and be called by action hooks. This is true even if you need code to exist outside of 
+WordPress
+. Code should only be accessible to people who are logged in and authorized, if it needs that kind of access. Your plugin's pages should be called via the dashboard like all the other settings panels, and in that way, they'll always have access to 
+WordPress
+ functions.
+https://developer.wordpress.org/plugins/hooks/
+There
+ are some exceptions to the rule in certain situations and for certain core files. In that case, we expect you to use 
+require_once
+ to load them and to use a function from that file immediately after loading it.
+If you are trying to "expose" an endpoint to be accessed directly by an external service, you have some options.
+You can expose a 'page' use 
+query_vars
+ and/or 
+rewrite rules
+ to create a virtual page which calls a function. 
+A practical example
+.
+You can create an 
+AJAX endpoint
+.
+You can create a 
+REST API endpoint
+.
+## Changing Active Plugins
+It is not allowed for plugins to change the activation status of other plugins, this is an action that must be performed by the user.
+It is also not allowed to interfere with the user's actions when activating or deactivating a plugin, unless that's done to prevent errors (For example: When your plugin depends on another plugin, deactivate your own plugin when that other plugin is not active).
+WordPress
+ 6.5 introduces 
+Plugin Dependencies
+,
+ you can use it to manage dependencies (although it's fine if you use this as a 
+fallback
+).
+## No publicly documented resource for your generated/compressed content
+In
+ reviewing your plugin, we cannot find a non-compiled version of your 
+javascript
+ and/or 
+css
+ related source code.
+In order to comply with our guidelines of human-readable code, we require you to include the source code and / or a link to the source code, this is true for your own code and for developer libraries you’ve included in your plugin. If you include a link, this may be in your source code, however we require you to also have it in your readme.
+https://developer.wordpress.org/plugins/wordpress-org/detailed-plugin-guidelines/#4-code-must-be-mostly-human-readable
+We
+ strongly feel that one of the strengths of open source is the ability to review, observe, and adapt code. By maintaining a public directory of freely available code, we encourage and welcome future developers to engage with 
+WordPress
+ and push it forward.
+That said, with the advent of larger and larger plugins using more complex libraries, people are making good use of build tools (such as composer or 
+npm
+) to generate their distributed production code. In order to balance the need to keep plugin sizes smaller while still encouraging open source development, we require plugins to make the source code to any compressed files available to the public in an easy to find location, by documenting it in the readme.
+For example, if you’ve made a Gutenberg plugin and used 
+npm
+ and 
+webpack
+ to compress and minify it, you must either include the source code within the published plugin or provide access to a public maintained source that can be reviewed, studied, and yes, forked.
+ If you choose to add a link to a repository, please make sure that the repository exists and is publicly accessible. 
+We will check those links
+ in the next review.
+We strongly recommend you include directions on the use of any build tools to encourage future developers.
+## Calling files remotely
+Offloading images, 
+js
+, 
+css
+, and other scripts to your servers or any remote service (like Google, 
+MaxCDN
+, jQuery.com 
+etc
+) is 
+disallowed. When you call remote data you introduce an unnecessary dependency on another site. If the file you're calling isn't a part of 
+WordPress
+ Core, then you should include it -locally- in your plugin, not remotely. If the file IS included in 
+WordPress
+ core, please call that instead.
+An exception to this rule is if your plugin is performing a service. We will permit this on a case by case basis. Since this can be confusing we have some examples of what are not permitted:
+Offloading 
+jquery
+ CSS files to Google - You should include the CSS in your plugin.
+Inserting an 
+iframe
+ with a help doc - A link, or including the docs in your plugin is preferred.
+Calling images from your own domain - They should be included in your plugin.
+Here are some examples of what we would permit:
+Calling font families from Google or their approved CDN (if GPL compatible)
+API calls back to your server to process possible spam comments (like 
+Akismet
+)
+Offloading comments to your own servers (like 
+Disqus
+)
+oEmbed
+ calls to a service provider (like Twitter or YouTube)
+Please remove external dependencies from your plugin and, if possible, include all files within the plugin (that is not called remotely). If instead you feel you are providing a service, please re-write your readme.txt in a manner that explains the service, the servers being called, and if any account is needed to connect.
+## High position for your admin dashboard menu item
+Your plugin registers its top-level admin menu item using a very high menu position, causing it to appear above or alongside core 
+WordPress
+ items.
+WordPress
+ has an 
+established admin hierarchy that users rely on for consistency and navigation
+: Posts, Media, Pages, 
+Appearance, Plugins, Users, Tools, Settings, etc. Placing a plugin in a prominent or unexpected position can disrupt this structure and create a cluttered experience, especially on sites with multiple plugins.
+Plugins should integrate into 
+WordPress
+, not compete with core items or other plugins for visibility.
+Best practices for menu placement include:
+Add configuration pages under 
+Settings
+ - 
+add_options_page
+()
+Add utility functionality under 
+Tools
+ - 
+add_management_page
+()
+Add extensions or integrations under the relevant parent plugin (for example, 
+WooCommerce
+-related pages under 
+WooCommerce
+) - 
+add_submenu_page
+()
+Use a lower menu position if a top-level item is necessary.
+Positioning a menu item prominently is often perceived as a visibility tactic rather than a usability-driven decision. 
+The 
+WordPress
+ admin interface is a workspace
+. Please adjust the menu placement accordingly.
+## Generic function/class/define/namespace/option names
+All plugins must have unique function names, namespaces, defines, class and option names. This prevents your plugin from conflicting with other plugins or themes. We need you to update your plugin to use more unique and distinct names.
+A good way to do this is with a prefix. For example, if your plugin is called "Coming Soon Maintenance Mode" then you could use names like these:
+function 
+comisoma_save_post
+(){ ... }
+class 
+COMISOMA_Admin
+ { ... }
+update_option
+( '
+comisoma_options
+', $options );
+add_shortcode
+( '
+comisoma_shortcode
+', $
+callback
+ );
+register_setting
+( '
+comisoma_settings
+', '
+comisoma_user_id
+', ... );
+define( 'COMISOMA_PLUGIN_DIR', 
+plugin_dir_path
+( __FILE__ ) );
+global $
+comisoma_options
+;
+add_action
+('
+wp_ajax_
+comisoma_
+save_data
+', ... );
+namespace 
+awordpresslife
+\
+comingsoonmaintenancemode
+;
+Disclaimer: These are just examples that may have been self-generated from your plugin 
+name,
+ we trust you can find better options. If you have a good alternative, please use it instead, this is just an example.
+The prefix should be 
+at least four (4) characters long
+ (don't try to use two- or three-letter prefixes anymore). We host almost 100,000 plugins on WordPress.org alone. There are tens of thousands more outside our servers. Believe 
+us,
+ you're likely to encounter conflicts.
+You also need to avoid the use of __ (double underscores), 
+wp
+_ ,
+ or _ (single underscore) as a prefix. Those are reserved for 
+WordPress
+ itself. You can use them inside your classes, but not as stand-alone function.
+Please remember, if you're using _
+n(
+) or __() for translation, that's fine. We're 
+only
+ talking about functions you've created for your plugin, not the core functions from 
+WordPress
+. In fact, those core features are why you need to not use those prefixes in your own plugin! You don't want to break 
+WordPress
+ for your users.
+Related to this, using if (
+!
+function
+_exists
+('NAME')) { around all your functions and classes sounds like a great idea until you realize the fatal flaw. If something else has a function with the same name and their code loads first, your plugin will break. Using if-exists should be reserved for shared libraries only.
+Remember: Good prefix names are unique and distinct to your plugin. This will help you and the next person in debugging, as well as prevent conflicts.
+## Linking directly to 5 stars reviews.
+Linking to a filtered view of the reviews section to only show 5-star ratings 
+presents a misleading picture of the plugin’s overall feedback and reputation
+.
+It hides negative or constructive reviews, which could be critical for users to make informed decisions.
+ What’s the proper way to do it?
+If you want to link to reviews, it’s best to link to the main reviews page:
+https://wordpress.org/support/plugin/insta-type-gallery/reviews/
+You can certainly say something like "Check out our great reviews!" — 
+but
+ you should 
+let users see all reviews
+, not just the 
+favorable
+ ones.
+## PHP libraries that might conflict with the same library loaded by other plugins
+Your plugin has included a copy of a library in a way that might conflict with other copies of the same library loaded by other plugins.
+Remember that all 
+WordPress
+ plugins share the same execution space, which means that you have to pay special attention to how libraries are loaded, as you might be trying to load a library that another plugin has already loaded.
+Fortunately, there are ways to avoid these types of conflicts
+Recommended: Using composer, a tool to manage PHP dependencies, is one of the most convenient and maintainable ways to load a PHP library, it will avoid this kind of conflicts and you'll easily manage the updates of the library.
+Checking if the library was already loaded using 
+class_exists
+ or 
+function_exists
+ and avoid loading yourself if that's already loaded.
+## Using 
+load_plugin_
+textdomain
+(
+)
+ for loading the 
+plugin
+ translations is not needed for 
+WordPress
+.org 
+directory
+ since 
+WordPress
+ 4.6.
+When your 
+plugin
+ is hosted on 
+WordPress
+.org you don't longer need to include 
+load_plugin_
+textdomain
+(
+)
+ for the translations under your 
+plugin
+ slug "
+insta
+-type-gallery".
+Therefore you can remove that 
+call,
+ 
+WordPress
+ will automatically load the translations for you when needed.
+If you still support older 
+WordPress
+ versions you'll need to keep it, but please make sure to have the function call in a hook such as 
+init
+ to avoid issues for loading them too early. More information: 
+https://make.
+wordpress
+.org/core/2024/10/21/i18n-improvements-6-7/
+.
+## Variables and options must be escaped when 
+echo'd
+Much
+ related to sanitizing everything, all variables that are echoed need to be escaped when they're echoed, so it can't hijack users or (worse) admin screens. There are many esc_*() functions you can use to make sure you don't show people the wrong data, as well as some that will allow you to echo HTML safely.
+At this time, we ask you escape 
+all $-variables, options, and any sort of generated data when it is being echoed
+. That means you should not be escaping when you build a variable, but when you output it at the end. We call this 'escaping late.'
+Besides protecting yourself from a possible XSS vulnerability, escaping late makes sure that you're keeping the future you safe. While today your code may be only outputted hardcoded content, that may not be true in the future. By taking the time to properly escape 
+when
+ you echo, you prevent a mistake in the future from becoming a critical security issue.
+This remains true of options you've saved to the database. Even if you've properly sanitized when you saved, the tools for sanitizing and 
+escaping aren't interchangeable. Sanitizing makes sure it's safe for processing and storing in the database. Escaping makes it safe to output.
+Also keep in mind that sometimes a function is echoing when it should really be returning content instead. This is a common mistake when it comes to returning JSON encoded content. Very rarely is that actually something you should be echoing at all. Echoing is because it needs to be on the screen, read by a human. Returning (which is what you would do with an API) can be 
+json
+ encoded, though remember to 
+sanitize
+ when you save to that 
+json
+ object!
+There are a number of options to secure all types of content (html, email, 
+etc
+). Yes, even HTML needs to be properly escaped.
+https://developer.
+wordpress
+.org/apis/security/escaping/
+Remember: You must use the most appropriate functions for the context. There is pretty much an option for everything you could echo. 
+Even echoing HTML safely.
+## Allowing direct file access to plugin files
+Direct
+ file access occurs when someone directly queries a PHP file. This can be done by entering the complete path to the file in the browser's URL bar or by sending a POST request directly to the file.
+For files that only contain class or function definitions, the risk of something funky happening when accessed directly is minimal. However, for files that contain executable code (e.g., function calls, class instance creation, class method calls, or inclusion of other PHP files), the risk of security issues is hard to predict because it depends on the specific case, but it can exist and it can be high.
+You can easily prevent this by adding the following code at the beginning of all PHP files that could potentially execute code if accessed directly:
+    
+if
+ ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
+Add it after the 
+<
+?
+php
+ opening tag and after the 
+namespace
+ declaration, if any, but before any other code.
+## 
+Misc
+ Issues
+ERROR: 
+Internal.LineEndings.Mixed
+our-theme/awp-theme.php:1
+ - File has mixed line endings; this may cause incorrect results
+WARNING: 
+WordPress
+.WP.DiscouragedFunctions.wp_reset_query_wp_reset_query
+wp_reset_
+query
+(
+) is discouraged. Use 
+wp_reset_
+postdata
+(
+) instead.
+## T
+rademark abuse, which is a violation of our guidelines:
+Remove the use of any of trademarks from the 
+beginning 
+of your plugin's display name
+Remove any uses of trademarked logos from your banners and icons
+Why this is a violation
+Trademarks apply to the following aspects of your plugin:
+The URL
+ - You may not use someone's trademark in your 
+domain
+ name
+The Display Name
+ - You may not begin the display name with someone else's trademarked (or commonly recognized) term and, in some cases, you may not use the name AT ALL.
+All Images
+ - You may not use trademarked logos/images in your banner, screenshots, logos, etc.
+We also keep our eye on similar names. There's a concept known as brand confusion, so naming your company or plugin 
+similar
+ to another company (like 
+Facerange
+, say) you can 
+still
+ be legally compelled to change the name. This is why, for example, you cannot use '
+pagespeed
+' in your URL for a site optimization tool, even though Google's only trademark is on 'page 
+speed' (two words). The name is similar 
+enough
+ that we have been required to close plugins.
+Whenever we are pressed by a company to close your plugin due to a violation of their trademark, we are forced to do so without prior notice to you.
+We apologize for this inconvenience and are working to improve our system to prevent these situations from occurring.
+Before you ask “But what about everyone ELSE…” you should be aware that we have been mailing notifications to existing users in batches. A high number of those other developers will end up with their plugins 
+permanently 
+closed due to non-compliance with the guidelines.
+Be advised, should you change the name back to one that violates their brand and trademarks after this is resolved, or resume the use of their imagery in your icons and banners, we will close your plugins and suspend your account indefinitely.
+This is correct
+, for example
+:
+ 
+ 
+=== Album Gallery - Flickr Album Gallery ===
+This is 
+in-
+correct, for example: 
+Plugin
+ Name: Flickr Album Gallery - 2.2.1
+## Including Libraries Already In Core
+Your
+ 
+plugin
+ has included a copy of a library that 
+WordPress
+ already includes.
+WordPress
+ includes a number of useful libraries, such as 
+jQuery
+, Atom Lib, 
+SimplePie
+, 
+PHPMailer
+, 
+PHPass
+, and more. For security and stability reasons, plugins may not include those libraries in their own code, but instead must use the versions of those libraries packaged with 
+WordPress
+.
+You can see the 
+list
+ of 
+jQuery
+ Libraries here:
+https://developer.
+wordpress
+.org/reference/functions/wp_enqueue_script/#default-scripts-and-js-libraries-included-and-registered-by-
+wordpress
+While we do not YET have a decent public facing page to 
+list
+ all these libraries, we do have a 
+list
+ here:
+https://meta.trac.
+wordpress
+.org/browser/sites/trunk/api.
+wordpress
+.org/public_html/core/credits/wp-57.php#L573
+It’s fine to locally include add-ons not in core, but please ONLY add those additional files. For example, you do not need the entire 
+jquery
+ UI library for one file. If your code doesn't work with the built-in versions of 
+jQuery
+, it's most likely a 
+noConflict
+ issue.
+## Data 
+Must
+ be Sanitized, Escaped, and Validated
+When you include POST/GET/REQUEST/FILE calls in your plugin, it's important to sanitize, validate, and escape them. The goal here is to prevent a user from accidentally sending trash data through the system, as well as protecting them from potential security issues.
+SANITIZE:
+ Data that is input (either by a user or automatically) must be sanitized as soon as possible. This lessens the possibility of XSS vulnerabilities and MITM attacks where posted data is subverted.
+VALIDATE:
+ All data should be validated, no matter what. Even when you sanitize, remember that you don’t want someone putting in ‘dog’ when the only valid values are numbers.
+ESCAPE:
+ Data that is output must be escaped properly when it is 
+echo'd
+, so it can't hijack admin screens. There are many esc_*() functions you can use to make sure you don't show people the wrong data.
+To help you with this, 
+WordPress
+ comes with a number of sanitization and escaping functions. You can read about those here:
+https://developer.wordpress.org/plugins/security/securing-input/
+https://developer.wordpress.org/plugins/security/securing-output/
+Remember: You must use the 
+most
+ appropriate functions for the context. If you’re sanitizing email, use 
+sanitize_
+email
+(
+), if you’re outputting HTML, use 
+esc_html
+(), and so on.
+An easy mantra here is this
+:
+Sanitize 
+early
+Escape
+ Late
+Always 
+Validate
+Clean everything, check everything, escape everything, and never trust the users to always have input sane data. After all, users come from all walks of life.
+## Variables and options must be escaped when 
+echo'd
+Much
+ related to sanitizing everything, all variables that are echoed need to be escaped, so it can't hijack admin screens. There are many esc_*() functions you can use to make sure you don't show people the wrong data.
+This is true for all $-variables, as it's possible that an XSS vulnerability in another plugin, or a MITM (Man in the Middle) attack, could subvert your data. It's doubly important when you're echoing content on the back-end of 
+WordPress
+, as those are regularly targeted for exploits. By escaping, you ensure that you have future-proofed your plugin and protected your users.
+This remains true of options you've saved to the database. Even if you've properly sanitized when you saved, the tools for sanitizing and escaping aren't interchangeable (except for 
+esc_
+url
+(
+), and yes, we know that's confusing). Sanitizing makes sure it's safe for processing and storing in the database. Escaping makes it safe to output.
+Also keep in mind that sometimes a function is echoing when it should really be returning content instead. This is a common mistake when it comes to returning JSON encoded content. Very rarely is that actually something you should be echoing at all. Echoing is because it needs to be on the screen, read by a human. Returning (which is what you would do with an API) can be 
+json
+ 
+encoded, though remember to 
+sanitize
+ when you save to that 
+json
+ object!
+There are a number of options to secure all types of content (html, email, 
+etc
+). Yes, even HTML needs to be properly escaped.
+https://developer.wordpress.org/plugins/security/securing-output/
+Remember: You must use the 
+most
+ appropriate functions for the context. There is pretty much an option for everything you could echo.
+How to detect this
+:
+You can use the tool "
+WordPress
+ Coding Standards for PHPCS" or just find any 
+echo
+ , 
+print
+ , 
+printf
+ on your code and wrap any variable element inside it with an appropriate escaping function as late as possible.
+In case of the 
+_e
+ or 
+_ex
+ functions, use an alternative function that escapes the output, like 
+esc_html_e
+ or 
+esc_attr_
+e
+ ,
+ or simply use 
+__
+ or 
+_x
+ functions wrapped by a escaping function and inside an 
+echo
+ .
+Special situations
+:
+In some cases, your 
+plugin
+ will need to echo HTML code. To do that, you can make use of 
+wp_kses_post
+ or 
+wp_
+kses
+ .
+ The function 
+wp_kses_post
+ will allow any common HTML that can go inside a post content, 
+wp_kses
+ will allow any HTML that you set up using its second and third parameters, please refer to its documentation.
+Examples: 
+echo 
+wp_kses_
+post
+(
+$
+html_content
+);
+ or 
+echo 
+wp_kses
+($
+html_content
+, 'post');
+ or 
+echo 
+wp_kses
+($
+html_content
+, array( 'a', 'div', 'span' ));
+Also, the 
+plugin
+ might need to echo a JSON object. To do this, instead of using 
+json_
+encode
+(
+$value);
+ you can use 
+wp_json_encode
+($value);
+ which sanitizes the output.
+## Don't Serialize or JSON encode option_ saved data
+It's
+ unnecessary to 
+unserialize
+ and serialize data you save via option updates. The post, comment and user 
+meta
+ functions, and the functions for options and transients (and site meta) all transparently serialize and 
+unserialize
+ data for you.
+If you use serialize, that means that you’re serializing the data, then 
+update_option
+ is serializing serialized data, then 
+get_option
+ is 
+unserializing
+ it once, and 
+unserialize
+ is 
+unserializing
+ it again. The same is true of using 
+json_encode
+.
+Plus 
+neither actually sanitize or
+ validate anything.
+We need you to remove that from your code, so as not to cause unexpected breakage.
+## Failure to disclose third party or external services (readme file
+)
+Any usage of third party services, such as connecting to an external API, needs to be documented in the readme file.
+How to document this:
+Clearly explain that your plugin is relying on a third party service and under what circumstances.
+Provide a link to the service.
+Provide a link to the service's terms of use and/or privacy policies.
+There is no specific format for this, but please make sure you provide enough info and links to terms of use / privacy policies.
+## Undocumented use of a 3rd Party or external service
+We
+ permit plugins to require the use of 3rd party (i.e. external) services, provided they are properly documented in a clear manner.
+We require plugins that reach out to other services to disclose this, in clear and plain language, so users are aware of where data is being sent. This allows them to ensure that any legal issues with data transmissions are covered. This is true even if you are the 3rd party service.
+In order to do so, you must update your readme to do the following:
+Clearly explain that your plugin is relying on a 3rd party as a service and under what circumstances
+Provide a link to the 
+service .
+Provide a link to the service terms of use and/or privacy policies.
+Remember, this is for your own legal protection. Use of services must be upfront and well documented.
+## Incorrect Stable Tag
+In your readme, your 'Stable Tag' does not match the 
+Plugin
+ Version as indicated in your main 
+plugin
+ file.
+ERROR: Readme Stable tag and header versions are different 
+1.0 !
+= 1.0.2
+readme.txt - Stable tag: 1.0
+plugin-
+file
+.php
+ - Version: 1.0.2
+Your Stable Tag is meant to be the stable version of your 
+plugin
+, not of 
+WordPress
+. For your 
+plugin
+ to be properly downloaded from 
+WordPress
+.org, those values need to be the same. If they're out of sync, your users won't get the right version of your code.
+We recommend you use Semantic Versioning (aka 
+SemVer
+) for managing versions:
+https://en.wikipedia.org/wiki/Software_versioning
+https://semver.org/
+Please note: While currently using the stable tag of trunk currently works in the 
+Plugin Directory
+, it's not actually a supported or recommended 
+method to indicate new versions and has been known to cause issues with automatic updates.
+We ask you please properly use tags and increment them when you release new versions of your 
+plugin
+, just like you update the 
+plugin
+ version in the main file. Having them match is the best way to be fully forward supporting.
+## Do not use HEREDOC or NOWDOC syntax in your plugins
+While both are totally valid, and in many ways desirable features of PHP that allow you to output content, it comes with a cost that is too high for most plugins.
+The primary issue is that most (if not all) 
+codesniffers
+ won't detect lack of escaping in code when you use HEREDOC or NOWDOC. While there are ways around this they have the end result of dashing all that readability to the rubbish pile and leaving you with a jumbled mess that won't properly be scanned.
+We feel the risk here is much higher than the benefits, which is why we don't permit their use.
+Example(s) from
+:
+plugin-name
+/includes/shortcode.php:313 $
+lgf_fieldRecaptcha
+ .=
+ <<<HTML

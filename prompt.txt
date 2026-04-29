@@ -1,0 +1,28 @@
+plugin dashboard mai "Flickr Album Gallery Shortcode" ke baad ek box free plugin ki rating ke liye bhi bana do, check screenshot
+Review Link: https://wordpress.org/plugins/flickr-album-gallery/#reviews
+
+===
+
+1. correct pro URL - https://wpfrank.com/wordpress-plugins/flickr-album-gallery-pro/
+2. Copy shortcode button ko adjust karo, check screenshot: 
+3. flicgal-our-plugins page per kafi plugin ki banne rimage nahi aa rahi, "Companion" plugin ko hata do
+
+===
+
+1. Custom CSS setting ko remove ker do completely plugin m se
+2. screenshots ke issue fix karo
+3. Copy shortcode button se icon hata do, button per text "Copy Shortcode"
+4. Duplicate button ka icon bhi remove karo + iska background bhi se karo, button per text "Duplicate Gallery"
+5. Our Plugins and Our Themes page per product ke banner image bhi fetch ker lo
+
+
+===
+
+kuch aur improvement kern ah plugin mai
+- Jo bhi work aaj plugin mai kiye h usko local file mia likh do "fixes-log.md"
+Niche ke point mai locally implementation plan mai likh ker kerna h
+- Dashboard setting thoda mordern ker do jesa ki "Image Gallery" plugin ka h: http://localhost/free/wp-admin/post.php?post=156&action=edit
+- Plugin dashboard mai "Flickr Album Gallery Shortcode" ke under copy shortcod button add ker do, 
+- Jahan all galleries show hoti h, jis column mai shortcode show hota h usek pass Copy Shortcode and Duplicate Gallery ka button add ker do
+- Doc page bhi bana do jesa ki "Image Gallery" plugin ka h: 
+- "Our Plugins" and "Our Themes" page bhi bana do jesa ki "Image Gallery" plugin ka h, Our theme & plugins mai ye wali theme n plugins add kerna h: https://profiles.wordpress.org/farazfrank/#content-themes https://profiles.wordpress.org/farazfrank/#content-plugins

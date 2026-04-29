@@ -1,0 +1,20 @@
+# WordPress Plugin Git Ignore
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+*.bak
+*.swp
+*.tmp
+node_modules/
+vendor/
+composer.lock
+package-lock.json
+.antigravityignore
+plugin-check-issue.json
+docs/review-issues.md
+docs/fixes-log.md
+C:/Users/Pc-New/.gemini/antigravity/brain/d9272173-e3fb-4063-9cae-a67704a4a583/task.md
+C:/Users/Pc-New/.gemini/antigravity/brain/d9272173-e3fb-4063-9cae-a67704a4a583/implementation_plan.md
+C:/Users/Pc-New/.gemini/antigravity/brain/d9272173-e3fb-4063-9cae-a67704a4a583/walkthrough.md
